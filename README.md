@@ -1,5 +1,7 @@
 People who compile it themselves get no support whatsoever. Support is only available to verified buyers. See below on how to buy an official copy.
 
+[![Build](https://github.com/mrfrenchguy23445/AngelChest/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/mrfrenchguy23445/AngelChest/actions/workflows/build.yml)
+
 # AngelChest
 
 Download Links (SpigotMC):
