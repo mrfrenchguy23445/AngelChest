@@ -1,12 +1,10 @@
-<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xmlns="http://maven.apache.org/POM/4.0.0"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>de.jeff_media</groupId>
     <name>AngelChest</name>
     <artifactId>AngelChest</artifactId>
-    <version>14.0.0-RC5</version>
+    <version>14.0.1-RC5-SNAPSHOT</version>
     <description>Best available death chest / grave plugin!</description>
 
     <properties>
@@ -308,14 +306,8 @@
                                 </goals>
                                 <configuration>
                                     <target>
-                                        <replace
-                                                file="${project.build.directory}/generated-sources/${build.variant}/de/jeff_media/angelchest/AngelChestMain.java"
-                                                token="return true;"
-                                                value="return false;"/>
-                                        <replace
-                                                file="${project.build.directory}/generated-sources/${build.variant}/de/jeff_media/daddy/Daddy_Stepsister.java"
-                                                token="premium = true;"
-                                                value="premium = false;"/>
+                                        <replace file="${project.build.directory}/generated-sources/${build.variant}/de/jeff_media/angelchest/AngelChestMain.java" token="return true;" value="return false;"/>
+                                        <replace file="${project.build.directory}/generated-sources/${build.variant}/de/jeff_media/daddy/Daddy_Stepsister.java" token="premium = true;" value="premium = false;"/>
                                     </target>
                                 </configuration>
                             </execution>
